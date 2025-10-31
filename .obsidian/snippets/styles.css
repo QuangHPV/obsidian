@@ -1,0 +1,26 @@
+img {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    opacity: 1 !important;
+}
+
+.tree-item * {
+    font-size: 16px !important;
+}
+
+.tree-item-icon {
+    display: none !important;
+}
+
+ol > li::marker,
+ol > li.is-collapsed::marker,
+.cm-s-obsidian :is(.cm-formatting-list-ol, .cm-formatting-list-ol.is-collapsed) {
+    color: black;
+}
+
+
+
+
+
+

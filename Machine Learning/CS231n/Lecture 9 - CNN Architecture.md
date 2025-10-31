@@ -1,0 +1,4 @@
+LeNet
+AlexNet
+GoogLeNet
+ResNet

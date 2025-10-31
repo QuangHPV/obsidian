@@ -1,0 +1,2 @@
+Premise: there’s a benefit from compressing the raw perception into a latent generative model that is basically an abstract re-imagination of what happened. 
+- This relates to how we instinctively/subconciously act based on how we imagine the near future might play out.

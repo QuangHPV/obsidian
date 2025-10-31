@@ -1,0 +1,30 @@
+/* ==== OBSIDIAN IMAGE BLENDING SNIPPETS ==== */
+
+img {
+    position: relative;
+    display: inline-block;
+    background: inherit; /* Inherits theme background and texture */
+}
+
+img::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: inherit; /* Copies parent background including texture */
+    pointer-events: none;
+    z-index: -1;
+}
+
+.theme-dark img {
+    filter: invert(1) hue-rotate(180deg);
+    mix-blend-mode: screen;
+}
+
+.theme-light img {
+    mix-blend-mode: multiply;
+    filter: contrast(1.2) brightness(0.9);
+    background: var(--background-primary);
+}
